@@ -338,13 +338,13 @@ Answer aloud, then tap to check.
 
 ## What the results mean
 
-| If someone asks… | What to say |
-|---|---|
-| How fast was recognition? | "An 8-second clip took about **89 ms** on 5 songs and **129 ms** on 25 songs. Brute force, sliding the spectrogram over every song, took **1.26 s** on 25 songs, about **10× slower**." |
-| How robust is it to noise? | "With 8-second clips, it was **100% correct down to 0 dB SNR**, where the noise is as loud as the music. It was 80% correct at −10 dB." |
-| How accurate was the start time? | "Within **0.02 s** in our correctness tests. That is the limit set by the 46 ms frame tick." |
-| How short can a clip be? | "At 0 dB noise: 100% correct from **5 s**, 60% at 3 s, 10% at 1 s." |
-| Did the FFT itself help? | "Against a direct DFT, our FFT was **5× faster at 1,024 samples** and **18× at 4,096**. All **9 algorithm tests** and **19 API tests** passed." |
+| If someone asks…                 | What to say                                                                                                                                                                             |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| How fast was recognition?        | "An 8-second clip took about **89 ms** on 5 songs and **129 ms** on 25 songs. Brute force, sliding the spectrogram over every song, took **1.26 s** on 25 songs, about **10× slower**." |
+| How robust is it to noise?       | "With 8-second clips, it was **100% correct down to 0 dB SNR**, where the noise is as loud as the music. It was 80% correct at −10 dB."                                                 |
+| How accurate was the start time? | "Within **0.02 s** in our correctness tests. That is the limit set by the 46 ms frame tick."                                                                                            |
+| How short can a clip be?         | "At 0 dB noise: 100% correct from **5 s**, 60% at 3 s, 10% at 1 s."                                                                                                                     |
+| Did the FFT itself help?         | "Against a direct DFT, our FFT was **5× faster at 1,024 samples** and **18× at 4,096**. All **9 algorithm tests** and **19 API tests** passed."                                         |
 
 ## Demo and Q&A reference
 

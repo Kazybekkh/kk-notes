@@ -7,9 +7,13 @@
 
 When a robot sees a scene, there may be several good ways to act. A simple model trained to predict an average action can choose a poor compromise between them. Diffusion Policy treats an action sequence as something to *generate*: it starts with noise and repeatedly refines it while conditioned on what the robot sees.
 
+![[figures/dp-average-of-modes.svg]]
+
 ## The mechanism
 
 Training teaches the model how to remove noise from successful action sequences. At run time it samples a candidate sequence, executes only the near-term actions, observes again, and replans. This is receding-horizon control. The paper also studies visual conditioning and a time-series diffusion transformer. The abstract reports results on 12 tasks in four benchmarks, with an average improvement of 46.9% over its compared methods; that is a benchmark-specific result, not a universal gain.
+
+![[figures/dp-denoising.svg]]
 
 ## Terms to know
 

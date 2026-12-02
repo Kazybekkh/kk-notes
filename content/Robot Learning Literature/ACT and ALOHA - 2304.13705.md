@@ -11,6 +11,8 @@ Can comparatively inexpensive robot arms learn precise two-handed tasks from a s
 
 A one-step imitator can drift: a small error changes the next observation, causing another error. Human demonstrations also vary in timing. ACT's sequence prediction gives the policy a coherent short plan. The abstract reports six real-world tasks and 80-90% success for two examples after about ten minutes of demonstrations; check the full paper for the exact training and evaluation setup behind those figures.
 
+![[figures/act-chunk-vs-one-step.svg]]
+
 ## Terms to know
 
 **Bimanual** means two arms work together. **Closed-loop visual feedback** means the robot repeatedly uses camera images to correct its action. **End-to-end imitation** means the model is trained to map observations to actions from demonstrations, with relatively little hand-coded task logic.

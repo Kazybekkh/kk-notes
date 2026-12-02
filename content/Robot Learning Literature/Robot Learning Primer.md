@@ -6,6 +6,8 @@ Return to [[Start Here]]. This page defines the words you need to understand the
 
 A **robot policy** is a rule that takes an observation (for example camera images and joint positions) and chooses an action (for example a target gripper pose or joint command). A **trajectory** is a time-ordered sequence of observations and actions. A **demonstration** is a trajectory produced by a human or an existing controller. The robot's **embodiment** is its physical body: arm length, joints, gripper, sensors, and motion limits.
 
+![[figures/rl-policy-loop.svg]]
+
 The basic learning problem is: given many demonstrations, can a policy act successfully in a new situation? Success needs both the right task choice and actions the actual robot can execute. A policy that works on saved data can still fail on the real robot when a tiny mistake changes the next camera image.
 
 ## Common learning approaches
@@ -13,6 +15,8 @@ The basic learning problem is: given many demonstrations, can a policy act succe
 **Imitation learning** trains from demonstrations. **Behavior cloning** is the simplest version: fit a model that predicts the demonstrator's action from the observation. It does not directly learn from its own mistakes. **Reinforcement learning** instead improves a policy using trial-and-error feedback from a reward; collecting those trials on real hardware can be expensive or unsafe.
 
 An **action chunk** is a short sequence of future actions predicted together. The controller usually executes only part of it, observes again, and replans. This is **receding-horizon control**. A **diffusion policy** generates an action sequence by gradually removing noise, allowing more than one plausible way to complete a task. A **vision-language-action (VLA)** model uses images and language instructions to produce robot actions. A large VLA model is not automatically practical on a small arm: latency, data, compute, and action format matter.
+
+![[figures/rl-receding-horizon.svg]]
 
 ## Moving from humans to robots
 
