@@ -46,6 +46,8 @@ What happened: the new information **removed** the outcomes 1, 3, 5. We recomput
 
 In the sand picture: throw away all the sand outside $B$, then scale up what remains so it is one unit again.
 
+![[figures/ps02-conditioning-venn.svg]]
+
 **Die example:** $A=\{2\}$, $B=\{2,4,6\}$, $A\cap B=\{2\}$: $P(A\mid B)=\dfrac{1/6}{1/2}=\dfrac13$ ✓.
 
 ### Worked example 2.1: from a table
@@ -121,6 +123,8 @@ start <
 
 The four paths sum to $20/20=1$ ✓. $P(\text{one of each colour})=6/20+6/20=0.6$.
 
+![[figures/ps02-tree-balls.svg]]
+
 ---
 
 ## 2.3 Independence
@@ -189,6 +193,8 @@ Often $P(A)$ is hard to find directly, but easy once you know which "case" you a
 
 *Why:* $A$ is the disjoint union of the pieces $A\cap B_i$, and $P(A\cap B_i)=P(A\mid B_i)P(B_i)$ by the multiplication rule.
 
+![[figures/ps02-total-probability.svg]]
+
 ### Worked example 2.5: two machines
 
 A factory has two machines. Machine 1 makes 60% of parts, with a 2% defect rate. Machine 2 makes 40%, with a 5% defect rate.
@@ -198,6 +204,8 @@ P(\text{defect})=P(\text{def}\mid M_1)P(M_1)+P(\text{def}\mid M_2)P(M_2)=0.02(0.
 $$
 
 The overall rate, 3.2%, lies between 2% and 5%, closer to 2% because machine 1 makes more parts.
+
+![[figures/ps02-tree-machines.svg]]
 
 ---
 
@@ -272,6 +280,8 @@ Take **10,000 people**.
 - **100** have the disease. The test catches **95** of them.
 - **9,900** are healthy. The test wrongly flags 5% of them: **495**.
 - Total positives: $95+495=590$. Of these, only **95** are ill.
+
+![[figures/ps02-tree-medical-test.svg]]
 
 $$
 P(\text{ill}\mid\text{positive})=\frac{95}{590}\approx16\%.

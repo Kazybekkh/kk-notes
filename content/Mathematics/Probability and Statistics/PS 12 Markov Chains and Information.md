@@ -45,6 +45,8 @@ $$
 
 A sunny day is followed by sun with probability 0.9. A rainy day is followed by rain with probability 0.5.
 
+![[figures/ps12-weather-chain.svg]]
+
 ### Evolving a distribution
 
 Write the distribution over states at time $t$ as a row vector $\pi_t$. One step later:
@@ -78,6 +80,8 @@ $$
 In the long run it is sunny five days in six, whatever the starting weather.
 
 In the language of [[LA 08 Eigenvalues and Eigenvectors]], $\pi$ is a left eigenvector of $P$ with eigenvalue 1. The other eigenvalue here is $0.4$ (trace is $1.4$), and it controls the speed of convergence: the distance to stationarity shrinks by a factor of $0.4$ each step. Check: $0.9-0.833=0.067$, then $0.86-0.833=0.027$, then $0.844-0.833=0.011$.
+
+![[figures/ps12-convergence.svg]]
 
 A chain converges to a unique stationary distribution from any start when it is **irreducible** (every state can reach every other) and **aperiodic** (it does not cycle with a fixed period).
 
@@ -118,6 +122,8 @@ It measures uncertainty, and equals the minimum average number of bits needed to
 
 Entropy is largest for the uniform distribution and zero when the outcome is certain. In reinforcement learning, an entropy bonus rewards a policy for staying uncertain, which encourages exploration.
 
+![[figures/ps12-binary-entropy.svg]]
+
 ### Cross-entropy
 
 Suppose the truth is $p$ but you use a model $q$. Your average surprise is the **cross-entropy**:
@@ -146,6 +152,8 @@ Properties:
 Since $H(p)$ does not depend on the model, **minimizing cross-entropy, minimizing KL to the data distribution, and maximizing likelihood are the same thing.** Three names, one objective.
 
 **The asymmetry matters.** $D_{\mathrm{KL}}(p\,\|\,q)$ is huge wherever $p$ has mass and $q$ has almost none, so minimizing it forces $q$ to *cover* everything the data does. If the data has two modes and $q$ is a single Gaussian, the best cover is a wide blob over both, with its peak in the empty middle. The reverse direction, $D_{\mathrm{KL}}(q\,\|\,p)$, instead makes $q$ lock onto one mode. This is the mathematics behind the mode-averaging problem of [[PS 07 The Multivariate Gaussian]].
+
+![[figures/ps12-kl-directions.svg]]
 
 **Worked example.** $p=(0.5,0.5)$, $q=(0.9,0.1)$, in bits:
 

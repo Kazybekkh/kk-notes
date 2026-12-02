@@ -157,6 +157,8 @@ $$
 
 **Step 4: look at the residual.** Fitted values $p=A\hat x=(0.833,\;2.333,\;3.833)$. Residual $r=b-p=(0.167,\;-0.333,\;0.167)$.
 
+![[figures/la06-line-fit.svg]]
+
 **Step 5: verify perpendicularity.**
 
 - $r\cdot(1,1,1)=0.167-0.333+0.167=0$ ✓
@@ -187,6 +189,8 @@ A^\top A=\begin{bmatrix}4&2&6\\2&6&8\\6&8&18\end{bmatrix},\quad A^\top b=\begin{
 $$
 
 Solving gives $c_0=1$, $c_1=0$, $c_2=1$: the parabola $y=1+t^2$, which passes through all four points exactly. When the data fits the model perfectly, least squares finds the exact answer and the residual is zero.
+
+![[figures/la06-parabola-fit.svg]]
 
 > [!tip] What "linear" means in linear regression
 > The word refers to the **unknown coefficients**, not the input. $c_0+c_1t+c_2t^2$, $c_0+c_1\sin t$, and $c_0+c_1e^t$ are all fitted by linear least squares. $c_0e^{c_1t}$ is not (the unknown $c_1$ is inside the exponential).
@@ -263,6 +267,8 @@ $c_1=q_1\cdot v=\tfrac4{\sqrt2}=2\sqrt2$ and $c_2=q_2\cdot v=\tfrac2{\sqrt2}=\sq
 
 Check: $2\sqrt2\cdot\tfrac1{\sqrt2}(1,1)+\sqrt2\cdot\tfrac1{\sqrt2}(1,-1)=(2,2)+(1,-1)=(3,1)$ ✓.
 
+![[figures/la06-orthonormal-coordinates.svg]]
+
 **Least squares becomes trivial.** If $A=Q$ has orthonormal columns, the normal equations $Q^\top Q\hat x=Q^\top b$ become simply
 
 $$
@@ -288,6 +294,8 @@ u_3&=a_3-(q_1\cdot a_3)\,q_1-(q_2\cdot a_3)\,q_2,&q_3&=\frac{u_3}{\|u_3\|}
 $$
 
 Each subtraction removes a projection (chapter 2). What remains is perpendicular to everything before it.
+
+![[figures/la06-gram-schmidt.svg]]
 
 ### Worked example 6.5
 

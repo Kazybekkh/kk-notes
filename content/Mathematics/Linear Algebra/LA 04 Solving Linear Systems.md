@@ -34,6 +34,8 @@ $$
 
 **View 1: rows (equations as lines).** Each equation describes a line in the plane. The solution is the point where the two lines cross. Here they cross at $(1,2)$.
 
+![[figures/la04-row-view.svg]]
+
 **View 2: columns (finding a recipe).** Rewrite as one vector equation:
 
 $$
@@ -41,6 +43,8 @@ x\begin{bmatrix}1\\3\end{bmatrix}+y\begin{bmatrix}2\\4\end{bmatrix}=\begin{bmatr
 $$
 
 Now the question is: what amounts of the two column vectors build $(5,11)$? Answer: 1 of the first and 2 of the second.
+
+![[figures/la04-column-view.svg]]
 
 **View 3: matrix (running a map backwards).**
 
@@ -217,6 +221,8 @@ When there is a pivot in **every** column of $A$ and no impossible row, every va
 | consistent, and every column of $A$ has a pivot | **exactly one** solution |
 | consistent, and some column of $A$ has no pivot | **infinitely many** solutions |
 
+![[figures/la04-three-outcomes.svg]]
+
 **Pivot variables** are determined by the equations; **free variables** (columns without pivots) can be chosen freely.
 
 ### Why never exactly two?
@@ -262,6 +268,8 @@ The set of all solutions of $Ax=0$ is the **null space** of $A$ (the main topic 
 In example 4.4, $x_p=(2,0)$ and $x_h=t(-1,1)$.
 
 **Picture.** The solutions of $Ax=0$ form a line (or plane, ...) through the origin. The solutions of $Ax=b$ are that same line, **shifted** to pass through $x_p$. Same shape, moved.
+
+![[figures/la04-particular-plus-homogeneous.svg]]
 
 **Worked example 4.5 (a 3-unknown system).**
 

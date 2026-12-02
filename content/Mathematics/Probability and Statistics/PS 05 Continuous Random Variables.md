@@ -52,6 +52,8 @@ So the question is never "what is $P(X=3.2)$?" but "what is $P(3.15\le X\le3.25)
 
 **Probability is area under the density curve.** The total area is 1.
 
+![[figures/ps05-area-under-density.svg]]
+
 ### What the height means
 
 > [!warning] A density is not a probability
@@ -91,6 +93,8 @@ $p(x)=cx$ on $[0,2]$, zero elsewhere.
 
 **A probability.** $P(X\le1)=\int_0^1\tfrac x2\,dx=\tfrac14$. Only a quarter, because the density is low near 0.
 
+![[figures/ps05-triangular-density.svg]]
+
 **Mean.** $\mathbb E[X]=\int_0^2x\cdot\tfrac x2\,dx=\tfrac12\cdot\tfrac83=\tfrac43$.
 
 **Variance.** $\mathbb E[X^2]=\int_0^2x^2\cdot\tfrac x2\,dx=\tfrac12\cdot\tfrac{16}4=2$. So $\operatorname{Var}=2-\tfrac{16}9=\tfrac29$.
@@ -122,6 +126,8 @@ The **quantile** function runs the CDF backwards: the $q$-quantile is the value 
 
 **Worked example 5.2.** For example 5.1, $F(x)=\int_0^x\tfrac t2\,dt=\tfrac{x^2}4$ on $[0,2]$. Median: $\tfrac{x^2}4=\tfrac12$, so $x=\sqrt2\approx1.41$. That is slightly **above** the mean of $1.33$. The density has a long thin tail toward 0, which pulls the mean down more than the median. (A tail on one side always drags the mean toward it.)
 
+![[figures/ps05-triangular-cdf-median.svg]]
+
 ---
 
 ## 5.4 The uniform distribution
@@ -135,6 +141,8 @@ The **quantile** function runs the CDF backwards: the $q$-quantile is the value 
 The probability of a sub-interval is its **length divided by** $b-a$.
 
 **Worked example 5.3.** A bus arrives uniformly at random within a 10-minute window. $P(\text{wait}\le3\text{ min})=3/10$. Mean wait 5 minutes, standard deviation $10/\sqrt{12}\approx2.89$ minutes.
+
+![[figures/ps05-uniform-bus.svg]]
 
 **Why it matters:** computer random number generators produce Uniform(0,1) numbers, and every other distribution is built from them (section 5.8).
 
@@ -169,6 +177,8 @@ A component with exponential lifetime does not "wear out": if it has survived 1,
 - Mean time between faults: $0.5$ hours.
 - Median time between faults: $1-e^{-2x}=0.5$ gives $x=\ln2/2\approx0.347$ hours. Smaller than the mean, because the distribution has a long right tail.
 
+![[figures/ps05-exponential-2.svg]]
+
 ---
 
 ## 5.6 The normal (Gaussian) distribution
@@ -190,6 +200,8 @@ A component with exponential lifetime does not "wear out": if it has survived 1,
 
 The result is the familiar **bell curve**: a single peak at $\mu$, symmetric, with width set by $\sigma$.
 
+![[figures/ps05-normal-sigmas.svg]]
+
 ### The 68-95-99.7 rule
 
 | Within | Probability |
@@ -199,6 +211,8 @@ The result is the familiar **bell curve**: a single peak at $\mu$, symmetric, wi
 | $\mu\pm3\sigma$ | about 99.7% |
 
 The exact multiplier for 95% is **1.96**. That number reappears constantly in statistics ([[PS 10 Confidence Intervals and Hypothesis Tests]]).
+
+![[figures/ps05-normal-68-95.svg]]
 
 ### Standardizing: z-scores
 
@@ -224,6 +238,8 @@ By symmetry, $\Phi(-z)=1-\Phi(z)$.
 Adult heights are $\mathcal N(170,10^2)$ cm.
 
 **$P(\text{height}>185)$.** $z=\dfrac{185-170}{10}=1.5$. $P=1-\Phi(1.5)=1-0.933=0.067$.
+
+![[figures/ps05-normal-heights-tail.svg]]
 
 **$P(160<\text{height}<180)$.** $z$ from $-1$ to $1$: $\Phi(1)-\Phi(-1)=0.841-0.159=0.682$.
 
@@ -278,6 +294,8 @@ $$
 
 Squaring pushes values toward 0 (since $0.5^2=0.25$), so the density piles up near 0.
 
+![[figures/ps05-transform-density.svg]]
+
 In several dimensions the factor becomes the absolute determinant of the Jacobian ([[LA 07 Determinants]]). This is exactly how **normalizing flows** compute densities.
 
 ---
@@ -290,6 +308,8 @@ In several dimensions the factor becomes the absolute determinant of the Jacobia
 > If $U\sim$ Uniform(0,1) and $F$ is a CDF, then $X=F^{-1}(U)$ has CDF $F$.
 
 *Why:* $P(X\le x)=P(F^{-1}(U)\le x)=P(U\le F(x))=F(x)$.
+
+![[figures/ps05-inverse-transform.svg]]
 
 **Worked example 5.7: exponential samples.** $F(x)=1-e^{-\lambda x}$. Solve $u=1-e^{-\lambda x}$: $x=-\dfrac{\ln(1-u)}\lambda$. So `x = -np.log(1 - rng.random()) / lam` produces exponential samples from uniform ones.
 

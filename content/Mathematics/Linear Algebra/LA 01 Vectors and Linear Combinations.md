@@ -159,6 +159,8 @@ Why does it match the entry-by-entry rule? Walking east 3 and then east $-1$ (th
 
 If you instead walk $v$ first and then $u$, you finish at the same point, because $u+v=v+u$ (ordinary addition does not care about order). The two routes form the sides of a **parallelogram**, and $u+v$ is its diagonal.
 
+![[figures/la01-parallelogram.svg]]
+
 ### Rules that addition obeys
 
 These all follow directly from the same rules for ordinary numbers, entry by entry:
@@ -178,6 +180,8 @@ Here $-v$ is the vector with every entry negated, for example $-(3,1)=(-3,-1)$. 
 > $u-v$ is the arrow that goes **from the tip of $v$ to the tip of $u$**. Check: start at $v$, add $u-v$, and you get $v+(u-v)=u$.
 >
 > With $u=(5,4)$ and $v=(2,1)$: $u-v=(3,3)$. If a robot's hand is at $v$ and the target is at $u$, then $u-v$ is exactly the move it must make.
+
+![[figures/la01-subtraction.svg]]
 
 > [!question]- Check yourself
 > 1. Compute $(2,-1,0)+(1,1,1)$.
@@ -219,6 +223,8 @@ $$
 | $c<0$ | flips to the opposite direction, then stretches by $\lvert c\rvert$ |
 
 The important thing: **scaling never turns a vector sideways**. Every multiple $cv$ lies on the same line through the origin as $v$. We will use this fact many times.
+
+![[figures/la01-scaling.svg]]
 
 ### Rules
 
@@ -299,6 +305,8 @@ $$
 
 *Step 5: check.* $1(1,0)+2(1,1)=(1,0)+(2,2)=(3,2)$. Correct.
 
+![[figures/la01-combination.svg]]
+
 > [!important] The key connection
 > Finding weights for a linear combination **is the same thing as solving a system of linear equations**. This link between vectors and equation systems is the backbone of the whole course. Chapter 4 ([[LA 04 Solving Linear Systems]]) gives a method that works for any size.
 
@@ -316,6 +324,8 @@ $$
 Multiply the first equation by 2: $2c_1+4c_2=2$. But the second equation says the same left side equals 5. Since $2\neq5$, **there is no solution**.
 
 Why? Look at the ingredients: $v_2=2v_1$. Both point along the same line, so every combination stays on that line. The target $(1,5)$ is not on it.
+
+![[figures/la01-no-solution.svg]]
 
 **Worked example 1.7 (many solutions).** Write $b=(3,6)$ using the same $v_1=(1,2)$, $v_2=(2,4)$. The equations are $c_1+2c_2=3$ and $2c_1+4c_2=6$. The second is just twice the first, so we only really have one equation with two unknowns. Choose any $c_2$, say $c_2=t$, then $c_1=3-2t$. For example $t=0$ gives $3v_1$, and $t=1$ gives $v_1+v_2$. Both equal $(3,6)$. There are infinitely many ways.
 

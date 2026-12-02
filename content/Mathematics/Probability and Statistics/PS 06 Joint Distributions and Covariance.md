@@ -53,6 +53,8 @@ $$
 P\big((X,Y)\in R\big)=\iint_Rp(x,y)\,dx\,dy.
 $$
 
+![[figures/ps06-joint-density-surface.svg]]
+
 Everything below works the same way, with sums replaced by integrals.
 
 ---
@@ -162,6 +164,8 @@ Look at the product $(X-\mu_X)(Y-\mu_Y)$:
 
 If high-high and low-low pairs dominate, the average product is positive. If high-low pairs dominate, it is negative. If there is no tendency either way, they cancel to about zero.
 
+![[figures/ps06-covariance-quadrants.svg]]
+
 | Covariance | Meaning |
 |---|---|
 | positive | tend to move in the same direction |
@@ -216,6 +220,8 @@ Covariance depends on units: measure $X$ in centimetres instead of metres and th
 | around $-0.7$ | a clear downward cloud |
 | $-1$ | points exactly on a downward line |
 
+![[figures/ps06-correlation-panels.svg]]
+
 **Why bounded by 1?** After subtracting the means, correlation is exactly the **cosine of the angle** between the two variables viewed as vectors ([[LA 02 Dot Product Length and Angle]]), and Cauchy-Schwarz bounds any cosine by 1.
 
 **Worked example 6.2.** For the weather table: $\sigma_X=\sqrt{0.4\times0.6}\approx0.490$ and $\sigma_Y=\sqrt{0.65\times0.35}\approx0.477$. So
@@ -238,6 +244,8 @@ A moderate negative relationship.
 > Correlation only detects **straight-line** relationships. A U-shaped relationship can have zero correlation.
 >
 > **Independent ⇒ uncorrelated. Uncorrelated ⇏ independent.**
+
+![[figures/ps06-uncorrelated-dependent.svg]]
 
 > [!warning] 2. Correlation does not imply causation
 > Ice cream sales and drownings are positively correlated. Ice cream does not cause drowning: hot weather drives both. A **confounder** (a common cause), **reverse causation**, or **selection effects** can all create correlation without the causal link you might assume.
@@ -321,6 +329,8 @@ $$
 
 Even though $X$ and $Y$ are independent, the sum and difference are **negatively correlated**. Transformations create correlations.
 
+![[figures/ps06-sum-difference-ellipses.svg]]
+
 **Worked example 6.5: robot position.** A planar robot's estimated position $(x,y)$ has covariance $\Sigma=\begin{bmatrix}0.04&0\\0&0.01\end{bmatrix}$ m². What is the uncertainty in the distance travelled along the direction $d=(0.6,0.8)$? That distance is $d^\top p$, so its variance is
 
 $$
@@ -328,6 +338,8 @@ d^\top\Sigma d=0.36(0.04)+0.64(0.01)=0.0144+0.0064=0.0208,
 $$
 
 a standard deviation of about 0.144 m.
+
+![[figures/ps06-robot-position-ellipse.svg]]
 
 ---
 

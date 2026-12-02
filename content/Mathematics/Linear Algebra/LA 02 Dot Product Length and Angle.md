@@ -106,6 +106,8 @@ $$
 
 Notice that $3^2+4^2$ is exactly $v\cdot v$. That is no accident.
 
+![[figures/la02-length-pythagoras.svg]]
+
 > [!note] Definition: length (norm)
 > The **length** or **norm** of $v\in\mathbb R^n$ is
 > $$
@@ -192,6 +194,8 @@ $$
 
 *Step 1: draw the triangle.* Put $u$ and $v$ tail to tail at the origin. The third side joins their tips, and from chapter 1 that side is $u-v$.
 
+![[figures/la02-law-of-cosines.svg]]
+
 *Step 2: apply the law of cosines* with $a=\|u\|$, $b=\|v\|$, $c=\|u-v\|$:
 
 $$
@@ -219,6 +223,8 @@ Lengths are always positive, so the **sign** of $u\cdot v$ is the sign of $\cos\
 | positive | less than $90^\circ$ | roughly the same direction |
 | zero | exactly $90^\circ$ | perpendicular |
 | negative | more than $90^\circ$ | roughly opposite directions |
+
+![[figures/la02-dot-sign.svg]]
 
 **Worked example 2.8.** Angle between $u=(1,0)$ and $v=(1,1)$:
 
@@ -258,6 +264,8 @@ In 2-D and 3-D this matches the usual right angle, because $\cos90^\circ=0$. In 
 By this definition the zero vector is orthogonal to every vector. That is a harmless convention.
 
 **Worked example 2.11.** Find all vectors orthogonal to $(2,3)$. We need $(x,y)$ with $2x+3y=0$, that is $y=-\tfrac23x$. All multiples of $(3,-2)$ work. In 2-D, the perpendicular directions to a given vector form a line.
+
+![[figures/la02-orthogonal-line.svg]]
 
 **Worked example 2.12.** Find $k$ so that $(1,k,2)$ is orthogonal to $(3,1,-1)$. We need $3+k-2=0$, so $k=-1$.
 
@@ -407,6 +415,8 @@ That matches intuition: the shadow on the horizontal axis keeps only the horizon
 - Check: $e\cdot a=-0.5+0.5=0$. ✓
 
 So $b$ splits into two perpendicular pieces: $(1.5,1.5)$ along $a$ and $(-0.5,0.5)$ across it.
+
+![[figures/la02-projection-example.svg]]
 
 **Worked example 2.17: a physical reading.** A force $F=(3,4)$ newtons pushes a cart that can only roll along the unit direction $d=(1,0)$. Only the component along the track does useful work: $F\cdot d=3$ newtons. The 4 newtons pushing sideways do nothing to move the cart. Work done over a displacement $s$ is exactly $F\cdot s$.
 

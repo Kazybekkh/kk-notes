@@ -30,6 +30,8 @@ A **graph** $G=(V,E)$ has a set of **vertices** (nodes) $V$ and a set of **edges
 
 **Running example.** $V=\{A,B,C,D,E\}$ and edges $AB, AC, BC, BD, DE$. Degrees: $A{:}2$, $B{:}3$, $C{:}2$, $D{:}2$, $E{:}1$. It is connected, and $A\text{-}B\text{-}C\text{-}A$ is a cycle.
 
+![[figures/dm10-running-example.svg]]
+
 ## The handshake lemma
 
 $$
@@ -52,6 +54,8 @@ Every edge has two ends and adds 1 to the degree of each. Check: $2+3+2+2+1=10=2
 | grid | lattice of cells | about $2n$ |
 
 A graph is **bipartite** exactly when it has no cycle of odd length. Matching workers to jobs, or users to items, are bipartite problems.
+
+![[figures/dm10-special-graphs.svg]]
 
 An occupancy grid for robot navigation is a graph: free cells are vertices, and neighbouring free cells are joined by edges.
 
@@ -104,6 +108,8 @@ def bfs(graph, start):
 
 Result: $A{:}0$, $B{:}1$, $C{:}1$, $D{:}2$, $E{:}3$.
 
+![[figures/dm10-bfs-layers.svg]]
+
 > [!important] BFS finds shortest paths in unweighted graphs
 > Vertices are discovered in order of distance, so the first time a vertex is reached is by a shortest path. Record each vertex's parent to recover the path itself.
 
@@ -146,6 +152,8 @@ Also $\Theta(|V|+|E|)$. DFS does **not** find shortest paths, but it is the righ
 ## Euler and Hamilton
 
 An **Euler circuit** uses every **edge** exactly once and returns to the start. A connected graph has one exactly when **every vertex has even degree**: each visit to a vertex enters on one edge and leaves on another, using edges in pairs. This settled the Königsberg bridges problem in 1736, the founding result of graph theory. Easy to test.
+
+![[figures/dm10-konigsberg.svg]]
 
 A **Hamiltonian cycle** visits every **vertex** exactly once. It sounds similar, yet no efficient test is known; the problem is NP-complete. The travelling salesman problem asks for the cheapest one. A small change of wording can move a problem from easy to (as far as anyone knows) intractable.
 

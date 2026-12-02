@@ -112,6 +112,8 @@ $$
 
 **Interpretation.** $S$ stretches by 3 along the diagonal direction $(1,1)$ and leaves the anti-diagonal direction $(1,-1)$ unchanged.
 
+![[figures/la09-circle-to-ellipse.svg]]
+
 ### Sum of rank-one pieces
 
 Multiplying out $Q\Lambda Q^\top$ column by column gives
@@ -246,6 +248,12 @@ Plot $z=x^\top Sx$ over the plane. The signs of the eigenvalues decide the shape
 | some $>0$, some $<0$ | indefinite | **saddle**: up one way, down another |
 | all $<0$ | negative definite | **dome**: unique highest point |
 
+![[figures/la09-bowl.svg]]
+
+![[figures/la09-trough.svg]]
+
+![[figures/la09-saddle.svg]]
+
 ### Level sets are ellipses
 
 For positive definite $S$, the curves $x^\top Sx=1$ are **ellipses** (ellipsoids in 3-D and beyond):
@@ -258,6 +266,8 @@ For positive definite $S$, the curves $x^\top Sx=1$ are **ellipses** (ellipsoids
 So a **large eigenvalue means a steep wall and a short axis**; a small eigenvalue means a gentle slope and a long axis.
 
 **Worked example 9.6.** For $S=\begin{bmatrix}2&1\\1&2\end{bmatrix}$, the ellipse $x^\top Sx=1$ has its short axis along $(1,1)$, of half-length $1/\sqrt3\approx0.58$, and its long axis along $(1,-1)$, of half-length $1$.
+
+![[figures/la09-level-ellipse.svg]]
 
 ---
 

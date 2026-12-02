@@ -82,6 +82,8 @@ $$
 A\cup B=\{1,2,3,4,5\},\quad A\cap B=\{3,4\},\quad A\setminus B=\{1,2\},\quad A^c=\{5,6\},\quad A\triangle B=\{1,2,5\}.
 $$
 
+![[figures/dm04-venn-example.svg]]
+
 $A$ and $B$ are **disjoint** when $A\cap B=\emptyset$.
 
 Venn diagrams (overlapping circles) are the right picture for two or three sets. Draw one whenever a set identity looks doubtful.
@@ -121,6 +123,8 @@ $$
 |A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|.
 $$
 
+![[figures/dm04-venn-three.svg]]
+
 **Example.** How many integers from 1 to 100 are divisible by 2 or by 5? $50+20-10=60$, where 10 counts the multiples of 10.
 
 The identical formula holds for probabilities ([[PS 01 Sample Spaces Events and Axioms]]).
@@ -146,6 +150,8 @@ $$
 Unlike sets, pairs are ordered: $(1,2)\neq(2,1)$.
 
 **Example.** $\{0,1\}\times\{x,y,z\}$ has $2\times3=6$ pairs. $\mathbb R\times\mathbb R=\mathbb R^2$ is the plane, and $\mathbb R^n$ is the space of vectors from [[LA 01 Vectors and Linear Combinations]]. A database table is a subset of a Cartesian product of its column domains.
+
+![[figures/dm04-cartesian-product.svg]]
 
 ## Partitions
 

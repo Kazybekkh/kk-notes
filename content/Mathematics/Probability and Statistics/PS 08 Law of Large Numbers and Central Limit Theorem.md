@@ -45,6 +45,8 @@ $$
 
 The average is centred on the truth, and its spread shrinks as $n$ grows. The two theorems describe what happens in the limit.
 
+![[figures/ps08-sampling-distribution.svg]]
+
 ---
 
 ## 8.2 The law of large numbers
@@ -76,6 +78,8 @@ $$
 \mathbb E[g(X)]\approx\frac1n\sum_{i=1}^ng(x_i).
 $$
 Reinforcement learning estimates expected returns this way; training estimates the expected loss this way.
+
+![[figures/ps08-lln-coin-fraction.svg]]
 
 ### What it does not mean: the gambler's fallacy
 
@@ -119,6 +123,8 @@ Consider the sum of dice:
 - **Two dice**: a triangle peaking at 7 (chapter 1). Middle sums can be made in more ways.
 - **Five dice**: already looks like a bell.
 
+![[figures/ps08-dice-sums-clt.svg]]
+
 Extreme totals need **every** die to be extreme in the same direction, which is rare. Middle totals can be reached in a huge number of ways. As more independent pieces are added, this effect overwhelms the shape of any single piece.
 
 ### Standard error
@@ -149,6 +155,8 @@ A sensor reading has mean 20 and standard deviation 4. You average 64 independen
 **Step 4: probability.** $P(Z>2)\approx1-0.977=0.023$.
 
 A single reading exceeds 21 quite often (about 40% of the time, if readings are roughly normal: $z=0.25$). The average of 64 almost never does.
+
+![[figures/ps08-average-vs-single.svg]]
 
 ### Worked example 8.2: sum of dice
 

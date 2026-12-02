@@ -117,6 +117,8 @@ $$
 
 $17\equiv2\pmod5$. $-1\equiv4\pmod5$. $38\equiv2\pmod{12}$: 38 hours after 12 o'clock the clock shows 2.
 
+![[figures/dm08-clock-mod12.svg]]
+
 Congruence mod $n$ is an equivalence relation ([[DM 05 Functions and Relations]]) with $n$ classes, represented by the remainders $0,1,\dots,n-1$.
 
 **Arithmetic respects congruence.** If $a\equiv a'$ and $b\equiv b'\pmod n$ then

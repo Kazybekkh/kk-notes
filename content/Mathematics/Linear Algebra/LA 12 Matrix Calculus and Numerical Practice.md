@@ -59,6 +59,8 @@ For a small step $d$, the change in $f$ is (approximately) the **dot product** o
 - **zero** when $d$ is perpendicular to $g$,
 - **most negative** when $d$ points opposite to $g$.
 
+![[figures/la12-gradient-level-curves.svg]]
+
 > [!important] Three facts about the gradient
 > 1. $\nabla f$ points in the direction of **steepest increase**.
 > 2. $-\nabla f$ points in the direction of **steepest decrease**. That is the direction gradient descent steps in.
@@ -187,6 +189,8 @@ $$
 
 That is zero at $q_2=0$ (arm straight) and $q_2=\pi$ (folded back): the **singularities**, where the hand cannot move in some direction no matter how the joints turn (chapters 5 and 7).
 
+![[figures/la12-two-link-arm.svg]]
+
 ---
 
 ## 12.5 The chain rule is matrix multiplication
@@ -306,6 +310,8 @@ The step size is **limited by the steepest direction** (too big and it overshoot
 - $\kappa=5$, best-case rate about $4/6\approx0.67$ per step.
 
 This is exactly why the animation shows one rate bouncing and the other crawling.
+
+![[figures/la12-gradient-descent.svg]]
 
 ---
 

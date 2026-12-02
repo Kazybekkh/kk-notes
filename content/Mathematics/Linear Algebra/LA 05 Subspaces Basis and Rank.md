@@ -58,6 +58,8 @@ In $\mathbb R^3$ there are exactly four kinds:
 - **Two crossing lines**, such as the $x$-axis together with the $y$-axis. $(1,0)+(0,1)=(1,1)$ is on neither. Fails rule 2.
 - **A circle.** Fails all three.
 
+![[figures/la05-not-subspaces.svg]]
+
 ### How to test
 
 To **show** a set is a subspace, check all three rules for arbitrary members. To show it is **not**, give one counterexample.
@@ -296,6 +298,8 @@ So:
 1. The null-space part is **thrown away**.
 2. The row-space part is mapped **one-to-one** onto the column space.
 3. The left null space is **never reached**.
+
+![[figures/la05-four-subspaces.svg]]
 
 Every matrix, of any shape, works this way. Chapter 10 (SVD) gives perfect perpendicular bases for all four pieces.
 

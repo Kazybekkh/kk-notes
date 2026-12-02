@@ -89,6 +89,8 @@ Because events are sets, set operations describe combinations of events:
 | **not** $A$ | $A^c$ | $\{1,3,5\}$ |
 | $A$ but not $B$ | $A\setminus B=A\cap B^c$ | $\{2,4\}$ |
 
+![[figures/ps01-die-events-venn.svg]]
+
 Two events are **disjoint** (mutually exclusive) when they cannot both happen: $A\cap B=\emptyset$. For example, "even" and "odd" are disjoint.
 
 > [!question]- Check yourself
@@ -155,6 +157,8 @@ If $A\subseteq B$, then $P(A)\le P(B)$.
 
 *Proof.* $B$ splits into the disjoint pieces $A$ and $B\setminus A$, so $P(B)=P(A)+P(B\setminus A)\ge P(A)$.
 
+![[figures/ps01-monotonicity.svg]]
+
 **In words:** a more specific event can never be more likely. "It rains and is windy" cannot be more probable than "it rains".
 
 > [!example] The conjunction fallacy
@@ -171,6 +175,8 @@ $$
 *Why.* Adding $P(A)+P(B)$ counts the sand on the overlap $A\cap B$ **twice**. Subtracting it once corrects the double count.
 
 *Proof.* Split $A\cup B$ into three disjoint pieces: $A\setminus B$, $A\cap B$, $B\setminus A$. Also $P(A)=P(A\setminus B)+P(A\cap B)$ and $P(B)=P(B\setminus A)+P(A\cap B)$. Add the last two and compare.
+
+![[figures/ps01-inclusion-exclusion.svg]]
 
 For three events:
 
@@ -215,6 +221,8 @@ $$
 
 six of them. So $P(\text{sum}=7)=6/36=1/6$.
 
+![[figures/ps01-two-dice-grid.svg]]
+
 > [!warning] Why ordered pairs?
 > If you list unordered results ($\{1,6\}$, $\{2,5\}$, $\{3,4\}$, ...), outcomes like "$\{3,3\}$" (one way) and "$\{3,4\}$" (two ways: $(3,4)$ or $(4,3)$) are **not** equally likely, and counting them as equal gives wrong answers. Imagine the dice are different colours: then the 36 ordered pairs are clearly equally likely.
 
@@ -226,6 +234,8 @@ six of them. So $P(\text{sum}=7)=6/36=1/6$.
 | Probability | $\tfrac1{36}$ | $\tfrac2{36}$ | $\tfrac3{36}$ | $\tfrac4{36}$ | $\tfrac5{36}$ | $\tfrac6{36}$ | $\tfrac5{36}$ | $\tfrac4{36}$ | $\tfrac3{36}$ | $\tfrac2{36}$ | $\tfrac1{36}$ |
 
 The middle sums are most likely because they can be made in the most ways. This "triangle" is the first hint of the central limit theorem ([[PS 08 Law of Large Numbers and Central Limit Theorem]]).
+
+![[figures/ps01-dice-sum-pmf.svg]]
 
 ### Worked example 1.2: at least one six in two rolls
 
@@ -281,6 +291,8 @@ $$
 | $P(\text{shared})$ | 0.117 | 0.411 | 0.507 | 0.706 | 0.970 | 0.999 |
 
 With just **23 people**, a shared birthday is more likely than not.
+
+![[figures/ps01-birthday-curve.svg]]
 
 **Why so few?** The intuition "23 is much less than 365" compares the wrong things. What matters is the number of **pairs** of people, each of which is a chance for a match: $\binom{23}2=253$ pairs. Each pair matches with probability $1/365$, and 253 chances at $1/365$ add up quickly.
 

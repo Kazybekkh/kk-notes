@@ -62,6 +62,8 @@ Since the evidence does not depend on $\theta$, you can usually ignore it while 
 
 Plot the prior and the likelihood as curves over $\theta$. **Multiply them point by point.** Where both are high, the posterior is high; where either is near zero, the posterior is near zero. The posterior always sits between the two, pulled toward whichever is **narrower** (more informative).
 
+![[figures/ps11-prior-likelihood-posterior.svg]]
+
 ---
 
 ## 11.2 Estimating a success rate: the Beta-Binomial model
@@ -86,6 +88,8 @@ For an unknown probability $\theta\in[0,1]$, a convenient prior is the **Beta di
 | Beta(2,2) | gentle hump at 0.5 | mild belief it is near 0.5 |
 | Beta(8,2) | peaked near 0.8 | fairly confident it is high |
 | Beta(50,50) | sharp spike at 0.5 | very confident it is 0.5 |
+
+![[figures/ps11-beta-priors.svg]]
 
 ### The update
 
@@ -121,6 +125,8 @@ Same flat prior, now **30 of 40** successes.
 - The posterior is now much narrower: its standard deviation is about $0.067$.
 
 As data accumulates, the likelihood dominates and the choice of prior matters less and less.
+
+![[figures/ps11-posteriors-sharpen.svg]]
 
 ### Sequential updating
 
@@ -203,6 +209,8 @@ A robot believes its position is $10\pm2$ m (prior variance 4). A sensor reads $
 - $\sigma^2_{\text{post}}=\dfrac1{1/4+1/1}=0.8$, so $\sigma_{\text{post}}\approx0.89$ m.
 
 The sensor is more precise than the prior, so the estimate moves most of the way to the reading, and the uncertainty drops below both 4 and 1.
+
+![[figures/ps11-gaussian-update.svg]]
 
 ### Several measurements
 

@@ -152,6 +152,8 @@ If $n$ objects are placed in $m$ boxes and $n>m$, some box holds at least two. M
 
 *A less obvious one.* Among any 5 points in a unit square, two are at most $\sqrt2/2$ apart. Divide the square into four half-size squares; two points share one, and the diagonal of a half-size square is $\sqrt2/2$.
 
+![[figures/dm07-pigeonhole-square.svg]]
+
 The principle proves that something exists without finding it. It is the reason lossless compression cannot shrink every file, and hash functions must have collisions.
 
 ## Worked example: poker hands

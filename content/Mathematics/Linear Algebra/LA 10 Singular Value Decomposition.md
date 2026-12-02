@@ -146,6 +146,8 @@ $$
 
 **Meaning.** The input direction $(1,1)$ is stretched the most, by 6.71, and comes out along $(1,3)$. The direction $(1,-1)$ is stretched least, by 2.24, and comes out along $(3,-1)$.
 
+![[figures/la10-svd-ellipse.svg]]
+
 ### Worked example 10.2: a non-square matrix
 
 $$
@@ -260,6 +262,8 @@ $$
 Eigenvalues: trace 28, det $180-169=11$, so $\lambda=14\pm\sqrt{196-11}=14\pm13.6$: about $27.6$ and $0.40$. The first direction carries $27.6/28\approx98.6\%$ of the variance. Its eigenvector solves $(10-27.6)a+13b=0$, so $b\approx1.35a$: the direction $(1,1.35)$ normalized, about $(0.59,0.80)$.
 
 The data is almost one-dimensional: the points lie close to a line through $(4,4)$ in direction $(0.59,0.80)$.
+
+![[figures/la10-pca.svg]]
 
 > [!warning] Two PCA mistakes
 > - **Forgetting to centre.** Without centring, the first "component" mostly points at the mean.

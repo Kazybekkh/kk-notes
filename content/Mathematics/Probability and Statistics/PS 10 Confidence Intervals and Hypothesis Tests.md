@@ -54,6 +54,8 @@ $$
 
 More confidence costs a **wider** interval. More data buys a **narrower** one (by $\sqrt n$).
 
+![[figures/ps10-central-95.svg]]
+
 ### Worked example 10.1
 
 100 cycle-time measurements give $\bar x=5.2$ s and $s=0.8$ s.
@@ -75,6 +77,8 @@ More confidence costs a **wider** interval. More data buys a **narrower** one (b
 
 **The correct meaning.** The **procedure** produces intervals that contain the true value in 95% of repeated experiments. Picture 100 research teams each collecting their own data and computing their own interval: about 95 of the intervals contain the truth, and about 5 miss it. You do not know which kind yours is.
 
+![[figures/ps10-repeated-intervals.svg]]
+
 **Practical reading.** Values inside the interval are **compatible** with the data. Values far outside are not. The width tells you how precisely you have measured.
 
 (If you want a statement like "95% probability that $\mu$ is here", you need a prior and a **credible interval**, [[PS 11 Bayesian Inference]].)
@@ -94,6 +98,8 @@ $$
 | 95% $t^*$ | 4.303 | 2.776 | 2.262 | 2.093 | 2.045 | 1.96 |
 
 With $n=5$ the interval is about 40% wider than the normal version would claim. With 3 data points it is more than twice as wide. Small samples carry much less information than intuition suggests.
+
+![[figures/ps10-t-vs-normal.svg]]
 
 This interval assumes the data are roughly normal. With small, skewed samples, be cautious.
 
@@ -200,6 +206,8 @@ Choose a **significance level** $\alpha$ **before** looking at the data (commonl
 
 **Step 4: p-value.** "At least as extreme" in **either** direction (a two-sided test, since a bias could go either way): $P(|Z|\ge2)=2\times0.0228\approx0.046$.
 
+![[figures/ps10-coin-test.svg]]
+
 **Step 5: decide.** $0.046<0.05$: reject fairness at the 5% level, but only just.
 
 With 55 heads instead: $z=1$, $p\approx0.32$. Entirely ordinary for a fair coin.
@@ -230,6 +238,8 @@ Every test can go wrong in two ways:
 - a **larger true effect**,
 - **less noise**,
 - a larger $\alpha$ (at the cost of more false alarms).
+
+![[figures/ps10-power.svg]]
 
 > [!warning] Underpowered studies mislead twice
 > A study with low power usually misses real effects. Worse, the "significant" results it does produce tend to **exaggerate** the effect, because only lucky, unusually large estimates cross the threshold.
@@ -266,6 +276,8 @@ For proportions, use $s^2=\hat p(1-\hat p)$ for each group.
 - SE $=\sqrt{\tfrac{0.16}{100}+\tfrac{0.21}{100}}=\sqrt{0.0037}\approx0.061$.
 - $z\approx1.64$, two-sided $p\approx0.10$. Not significant at 5%.
 - 95% interval for the difference: $0.10\pm0.12$, so $[-0.02,\;0.22]$. It includes zero: A might be no better at all, or up to 22 points better.
+
+![[figures/ps10-difference-interval.svg]]
 
 ### Paired comparisons
 

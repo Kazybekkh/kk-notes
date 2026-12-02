@@ -62,6 +62,8 @@ $$
 
 On average you gain 0.1 per bet, even though you lose 90% of the time. The rare big win carries the average.
 
+![[figures/ps04-balance-point.svg]]
+
 **Worked example 4.3: Bernoulli.** $\mathbb E[X]=1\cdot p+0\cdot(1-p)=p$.
 
 > [!question]- Check yourself
@@ -142,6 +144,8 @@ $$
 
 The values $\{4,6\}$ and $\{0,10\}$ (each equally likely) both have mean 5, but the second is far more spread out. Variance measures spread.
 
+![[figures/ps04-two-spreads.svg]]
+
 > [!note] Definition: variance
 > $$
 > \operatorname{Var}(X)=\mathbb E\big[(X-\mu)^2\big],\qquad\mu=\mathbb E[X].
@@ -214,6 +218,8 @@ $$
 \operatorname{sd}(X+Y)=\sqrt{\sigma_X^2+\sigma_Y^2}.
 $$
 
+![[figures/ps04-sd-triangle.svg]]
+
 **Worked example 4.12.** Two independent sensors each have noise $\sigma=3$ mm. The difference of their readings has $\sigma=\sqrt{9+9}\approx4.24$ mm, not 6 and not 0.
 
 **Worked example 4.13: binomial variance.** $X=X_1+\cdots+X_n$, independent Bernoullis each with variance $p(1-p)$: $\operatorname{Var}(X)=np(1-p)$.
@@ -246,6 +252,8 @@ $$
 This single fact explains why careful evaluation is expensive, why mini-batch gradients are noisy, and why more data gives diminishing returns.
 
 **Worked example 4.14.** A sensor has noise $\sigma=2$ cm. To get the average's noise down to $0.5$ cm, solve $2/\sqrt n=0.5$: $n=16$ readings. To get to $0.1$ cm: $n=400$.
+
+![[figures/ps04-square-root-law.svg]]
 
 ---
 

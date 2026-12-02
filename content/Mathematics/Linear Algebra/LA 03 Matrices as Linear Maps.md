@@ -79,6 +79,8 @@ $$
 
 Why is this view so important? Because it connects matrices back to chapter 1. **Asking "is there an $x$ with $Ax=b$?" is asking "is $b$ a linear combination of the columns of $A$?"** That single sentence organizes chapters 4 to 6.
 
+![[figures/la03-column-view.svg]]
+
 ### The row view (how you compute by hand)
 
 Each entry of $Ax$ is the **dot product of one row of $A$ with $x$**:
@@ -142,6 +144,8 @@ Because of the two rules, a linear map:
 It **can** rotate, stretch, squash, shear, reflect, and flatten.
 It **cannot** bend lines, or move the origin.
 
+![[figures/la03-shear-grid.svg]]
+
 **Not linear:**
 
 - $T(x)=x+1$ (a shift): $T(0)=1\neq0$.
@@ -196,6 +200,8 @@ $$
 
 Check on $(2,1)$: $R_{90}(2,1)=(-1,2)$. Draw both arrows; the second is the first turned a quarter-turn left.
 
+![[figures/la03-rotate-90.svg]]
+
 **Rotation by any angle $\theta$.** On the unit circle, $e_1$ rotated by $\theta$ lands at $(\cos\theta,\sin\theta)$. $e_2$ starts at $90^\circ$ and lands at angle $90^\circ+\theta$, which is $(-\sin\theta,\cos\theta)$:
 
 $$
@@ -203,6 +209,8 @@ R_\theta=\begin{bmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{bmatri
 $$
 
 Plug in $\theta=90^\circ$ and you recover $R_{90}$.
+
+![[figures/la03-rotation-theta.svg]]
 
 **Reflection across the $x$-axis.** $e_1$ stays, $e_2$ flips: $\begin{bmatrix}1&0\\0&-1\end{bmatrix}$.
 
@@ -231,6 +239,8 @@ This one **destroys information**: every point on a vertical line lands on the s
 | reflection | e.g. $\begin{bmatrix}1&0\\0&-1\end{bmatrix}$ | yes | yes |
 | shear | $\begin{bmatrix}1&1\\0&1\end{bmatrix}$ | no | yes |
 | projection | $\begin{bmatrix}1&0\\0&0\end{bmatrix}$ | no | **no** |
+
+![[figures/la03-gallery.svg]]
 
 > [!question]- Check yourself
 > 1. Write the matrix for rotation by $180^\circ$.

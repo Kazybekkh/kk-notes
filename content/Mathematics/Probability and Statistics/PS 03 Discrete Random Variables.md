@@ -70,6 +70,8 @@ For the two coins:
 
 A PMF is often drawn as a bar chart: one bar per value, with height equal to its probability.
 
+![[figures/ps03-coins-pmf.svg]]
+
 To find the probability of a set of values, add the PMF over that set: $P(X\ge1)=\tfrac12+\tfrac14=\tfrac34$.
 
 ### Cumulative distribution function
@@ -81,6 +83,8 @@ To find the probability of a set of values, add the PMF over that set: $P(X\ge1)
 > $$
 
 For the two coins: $F(0)=\tfrac14$, $F(1)=\tfrac34$, $F(2)=1$. Between those values it stays flat (a staircase). Every CDF starts at 0 on the far left, ends at 1 on the far right, and never decreases.
+
+![[figures/ps03-coins-cdf.svg]]
 
 Useful identity for integers: $P(a<X\le b)=F(b)-F(a)$.
 
@@ -102,6 +106,8 @@ Useful identity for integers: $P(a<X\le b)=F(b)-F(a)$.
 **Examples:** one coin flip, one grasp attempt, whether one prediction is correct, whether one email is spam.
 
 Its mean is $p$ and its variance is $p(1-p)$ (computed in chapter 4). The variance is largest at $p=0.5$, where the outcome is hardest to predict, and zero at $p=0$ or $1$, where there is no uncertainty.
+
+![[figures/ps03-bernoulli-variance.svg]]
 
 Bernoulli variables are the building blocks of everything else in this chapter.
 
@@ -150,6 +156,8 @@ A robot policy succeeds with probability $p=0.8$ on each trial. You run $n=5$ tr
 Check: the probabilities sum to 1.
 
 **The lesson.** Even with a true success rate of 80%, a 5-trial evaluation shows 3 or fewer successes with probability $0.0003+0.0064+0.0512+0.2048\approx0.26$. **More than a quarter of the time**, a good policy looks mediocre. Small evaluations are noisy. Chapter 10 quantifies how many trials you need.
+
+![[figures/ps03-binomial-5-08.svg]]
 
 ### Mean and variance
 
@@ -204,6 +212,8 @@ Rolling a die until a six appears:
 - $P(\text{more than 10 rolls})=P(\text{first 10 all fail})=\left(\tfrac56\right)^{10}\approx0.162$.
 - Expected number of rolls: 6.
 
+![[figures/ps03-geometric-sixes.svg]]
+
 ### Memorylessness
 
 > [!important] The geometric distribution has no memory
@@ -251,6 +261,8 @@ A robot cell averages 2 faults per 8-hour shift.
 - $P(\text{no faults in a shift})=e^{-2}\approx0.135$.
 - $P(\text{exactly 2})=\dfrac{2^2e^{-2}}{2!}=2e^{-2}\approx0.271$.
 - $P(\text{at least 3})=1-e^{-2}\left(1+2+\tfrac{4}{2}\right)=1-5e^{-2}\approx0.323$.
+
+![[figures/ps03-poisson-2.svg]]
 
 ### Worked example 3.4: scaling the interval
 

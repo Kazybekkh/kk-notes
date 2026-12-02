@@ -26,6 +26,8 @@ Trees are minimally connected: remove any edge and the graph splits; add any edg
 
 **Rooted trees.** Choose one vertex as the **root**. Every other vertex then has one **parent** (the next vertex toward the root) and possibly **children**. The **depth** of a vertex is its distance from the root; the **height** of the tree is the greatest depth.
 
+![[figures/dm11-rooted-tree.svg]]
+
 A **binary tree** gives each vertex at most two children. A binary tree of height $h$ has at most $2^{h+1}-1$ vertices, so holding $n$ items needs height at least about $\log_2n$. That is why balanced search trees, heaps and binary search all run in $\Theta(\log n)$ ([[DM 09 Recurrences and Asymptotics]]).
 
 **Search trees from BFS and DFS.** Recording, for each discovered vertex, the edge used to discover it produces a spanning tree of the component. BFS gives a tree of shortest paths.
@@ -42,6 +44,8 @@ A **directed acyclic graph** (DAG) has directed edges and no directed cycle. Its
 4. If fewer than $n$ vertices were output, the graph has a cycle.
 
 **Worked example.** Getting dressed: socks $\to$ shoes, trousers $\to$ shoes, trousers $\to$ belt, shirt $\to$ belt, shirt $\to$ tie, tie $\to$ jacket, belt $\to$ jacket.
+
+![[figures/dm11-dressing-dag.svg]]
 
 Start: in-degree 0 are socks, trousers, shirt. Output socks; then trousers (shoes now has in-degree 0, belt has 1); then shirt (belt and tie now 0); then shoes, belt, tie; then jacket.
 
@@ -89,6 +93,8 @@ def dijkstra(graph, start):          # graph[u] = [(v, weight), ...]
 
 Shortest $S$ to $T$: 4, along $S\to B\to A\to T$. The direct-looking routes $S\to A\to T$ (5) and $S\to B\to T$ (6) are longer.
 
+![[figures/dm11-dijkstra-example.svg]]
+
 **Why it is correct.** When $u$ has the smallest tentative distance, any other route to $u$ would leave the finalized set through some vertex already at least as far, and with non-negative weights it can only get longer. So $d(u)$ is final.
 
 > [!warning] Negative weights break Dijkstra
@@ -121,6 +127,8 @@ Connect all vertices with the smallest total edge weight. The result must be a t
 Both are **greedy**: they make the locally best choice and never reconsider. That works here because of the **cut property**: for any split of the vertices into two groups, the cheapest edge crossing the split belongs to some minimum spanning tree. Greedy choices are usually not optimal, so this is worth noticing.
 
 **Worked example (Kruskal).** Edges: $AB\,1$, $BC\,2$, $AC\,3$, $CD\,4$, $BD\,5$. Take $AB$ (1), take $BC$ (2), skip $AC$ ($A$ and $C$ are already connected), take $CD$ (4). Three edges for four vertices; total 7.
+
+![[figures/dm11-kruskal-example.svg]]
 
 Applications: designing cheap cable or pipe networks, clustering (build the tree, then cut its most expensive edges), and approximation algorithms for the travelling salesman problem.
 

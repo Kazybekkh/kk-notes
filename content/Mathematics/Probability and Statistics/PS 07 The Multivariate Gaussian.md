@@ -79,6 +79,8 @@ Suppose a cloud is long and thin: wide in the $x$-direction, narrow in $y$. A po
 - Point $(3,0)$: $d_M^2=\tfrac{9}{9}+0=1$. One standard deviation: ordinary.
 - Point $(0,3)$: $d_M^2=0+\tfrac91=9$, so $d_M=3$. Three standard deviations: rare.
 
+![[figures/ps07-mahalanobis.svg]]
+
 ### Use: outlier rejection
 
 A robot predicts where a landmark should appear, with some uncertainty $\Sigma$. A measurement arrives. If its Mahalanobis distance from the prediction is too large (say, beyond 3), it is probably a false detection and is discarded. This is called **gating**, and it is standard in tracking and localization.
@@ -115,6 +117,8 @@ Eigenvalues 3 and 1, with eigenvectors $\tfrac1{\sqrt2}(1,1)$ and $\tfrac1{\sqrt
 
 The cloud is tilted upward at $45^\circ$. The correlation is $\rho=\dfrac1{\sqrt2\sqrt2}=0.5$, positive, matching the upward tilt.
 
+![[figures/ps07-tilted-ellipse.svg]]
+
 ### Reading a $2\times2$ covariance at a glance
 
 | $\Sigma$ | Shape of the cloud |
@@ -147,6 +151,8 @@ $$
 $$
 
 A round cloud becomes a tilted ellipse.
+
+![[figures/ps07-linear-map-ellipse.svg]]
 
 **Worked example 7.4: sum of independent Gaussians.** $X\sim\mathcal N(1,4)$, $Y\sim\mathcal N(2,9)$ independent. Then $X+Y\sim\mathcal N(3,13)$.
 
@@ -216,6 +222,8 @@ $$
 
 Before: $X_1$ had mean 0, variance 2. After: mean 1, variance 1.5. The estimate moved halfway toward the observation (gain $\tfrac12$) and the uncertainty dropped by a quarter.
 
+![[figures/ps07-conditioning.svg]]
+
 ### Worked example 7.7: strong correlation
 
 Same, but $\Sigma=\begin{bmatrix}1&0.9\\0.9&1\end{bmatrix}$ and $X_2=1$:
@@ -281,6 +289,8 @@ With $\Sigma=\sigma^2I$, the first term is $-\dfrac{\|x-\mu\|^2}{2\sigma^2}$. So
 > A robot must pass an obstacle. Half the demonstrations go **left**, half go **right**. Fit a single Gaussian to the steering commands: its mean is the average, **straight ahead**, straight into the obstacle. Its variance is large, but no sample from it reliably represents either good choice.
 >
 > A Gaussian has **one** peak. When the data has several distinct good answers (**multimodal** data), a single Gaussian blends them into a bad one.
+
+![[figures/ps07-mode-averaging.svg]]
 
 This is the core motivation for mixture models, **diffusion policies** and **action chunking** in robot learning ([[08 Diffusion and Flow Matching]], [[07 ACT and Action Sequences]]).
 

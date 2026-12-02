@@ -53,6 +53,8 @@ Walk from $e_1$ to $e_2$: that is a counterclockwise turn. After the map, walk f
 
 A reflection in a mirror flips orientation (your left hand becomes a right hand). A rotation never does.
 
+![[figures/la07-orientation.svg]]
+
 ### Why zero matters most
 
 > [!important] The invertibility test
@@ -76,6 +78,8 @@ $$
 
 **Worked example 7.1.** $\det\begin{bmatrix}3&1\\1&2\end{bmatrix}=6-1=5$. Areas are multiplied by 5.
 
+![[figures/la07-unit-square-area.svg]]
+
 **Worked example 7.2.** $\det\begin{bmatrix}1&2\\2&4\end{bmatrix}=4-4=0$. The columns $(1,2)$ and $(2,4)$ are parallel; the parallelogram is flat.
 
 **Worked example 7.3.** Rotation by $\theta$: $\det R_\theta=\cos^2\theta+\sin^2\theta=1$. Rotations keep area and orientation.
@@ -91,6 +95,8 @@ Start with columns $(a,c)$ and $(b,d)$, and suppose $a\neq0$.
 1. Subtract $\tfrac ba$ times column 1 from column 2. This is a shear, so the area is unchanged. Column 2 becomes $\big(0,\;d-\tfrac{bc}a\big)$.
 2. Now subtract a multiple of the new column 2 from column 1 to clear its second entry. Another shear. Column 1 becomes $(a,0)$.
 3. The shape is now a rectangle with sides $a$ and $d-\tfrac{bc}a$. Its signed area is $a\left(d-\tfrac{bc}a\right)=ad-bc$.
+
+![[figures/la07-shear-argument.svg]]
 
 > [!question]- Check yourself
 > 1. Compute $\det\begin{bmatrix}5&2\\3&1\end{bmatrix}$. Does the map flip orientation?
@@ -264,6 +270,8 @@ $$
 $$
 
 That is why $dx\,dy=r\,dr\,d\theta$. The same factor appears when transforming probability densities ([[PS 05 Continuous Random Variables]]).
+
+![[figures/la07-polar-patch.svg]]
 
 ### Cross product in 3-D
 

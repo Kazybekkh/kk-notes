@@ -38,6 +38,8 @@ Apply $A=\begin{bmatrix}2&0\\0&3\end{bmatrix}$ to a few vectors:
 
 $(1,0)$ and $(0,1)$ are special: $A$ stretches them without changing their direction. Every other direction gets turned.
 
+![[figures/la08-diagonal-turning.svg]]
+
 ### The definition
 
 > [!note] Definition: eigenvector and eigenvalue
@@ -145,6 +147,8 @@ Equation: $2v_1+v_2=0$, so $v_2=-2v_1$. Eigenvector $(1,-2)$.
 
 **Check.** $A(1,1)=(5,5)=5(1,1)$ ✓. $A(1,-2)=(4-2,\;2-6)=(2,-4)=2(1,-2)$ ✓.
 
+![[figures/la08-eigenvectors-example.svg]]
+
 > [!tip] A built-in error check
 > When you compute $A-\lambda I$ for a genuine eigenvalue, its rows **must** be dependent. If elimination gives you a pivot in every column, your eigenvalue is wrong.
 
@@ -248,6 +252,8 @@ $$
 For $k=3$: $125(1,1)+8(1,-2)=(133,109)$.
 
 *Step 3: long-run behaviour.* As $k$ grows, $5^k$ dwarfs $2^k$. So $A^kx$ points more and more along $v_1=(1,1)$, and grows by a factor of about 5 each step.
+
+![[figures/la08-power-iteration.svg]]
 
 ### When is a matrix diagonalizable?
 

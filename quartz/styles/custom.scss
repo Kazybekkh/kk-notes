@@ -1,3 +1,11 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// inkfig figures are black line art: invert them in dark mode
+:root[saved-theme="dark"] article img[src$=".svg"] {
+  filter: invert(1);
+}
+:root[saved-theme="dark"] article object[data$=".svg"] {
+  filter: invert(1);
+} // Quartz v5 embeds ![[x.svg]] as <object>

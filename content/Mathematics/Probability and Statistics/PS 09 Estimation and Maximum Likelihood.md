@@ -73,6 +73,8 @@ How much does the estimate jump around from one dataset to another? $\operatorna
 | **low bias** | tight cluster on target: ideal | scattered around the target |
 | **high bias** | tight cluster, off target | scattered and off target |
 
+![[figures/ps09-darts-bias-variance.svg]]
+
 ### The bias-variance tradeoff
 
 An estimator with a **little** bias but **much** less variance can have lower MSE than an unbiased one. Accepting some bias to cut variance is a deliberate and very common strategy: it is what **regularization** does (section 9.8).
@@ -179,6 +181,8 @@ $$
 
 The **observed fraction**. With 7 heads in 10 flips, $\hat p=0.7$.
 
+![[figures/ps09-coin-likelihood.svg]]
+
 This is reassuring: the principle reproduces common sense in the simple case, which is evidence that it can be trusted in complicated cases where common sense gives no answer.
 
 ### Worked example 9.3: Poisson counts
@@ -281,6 +285,8 @@ $$
 
 Being right confidently costs almost nothing. Being **confidently wrong** is punished severely. The connection to information theory is explained in [[PS 12 Markov Chains and Information]].
 
+![[figures/ps09-cross-entropy.svg]]
+
 **Behaviour cloning** with discrete actions is exactly this: the expert's actions are the labels, and the policy is trained to maximize their likelihood ([[06 Imitation and Distribution Shift]]).
 
 ---
@@ -294,6 +300,8 @@ Maximum likelihood uses **only** the training data. With a flexible model and li
 **Extreme example.** A coin shows 3 heads in 3 flips. MLE says $\hat p=1$: the coin **never** shows tails. That is a confident and almost certainly wrong conclusion from tiny data. (High variance.)
 
 A polynomial with as many parameters as data points passes through every point exactly, including the noise, and predicts wildly between them.
+
+![[figures/ps09-overfitting-polynomial.svg]]
 
 ### Remedies
 

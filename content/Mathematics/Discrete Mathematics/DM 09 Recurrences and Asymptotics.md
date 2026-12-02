@@ -39,11 +39,15 @@ $$
 
 **Worked example.** Show $3n^2+5n+2=O(n^2)$. For $n\ge1$: $5n\le5n^2$ and $2\le2n^2$, so $3n^2+5n+2\le10n^2$. Take $c=10$, $n_0=1$. It is also $\Omega(n^2)$ (since it is at least $3n^2$), hence $\Theta(n^2)$.
 
+![[figures/dm09-big-theta-sandwich.svg]]
+
 **Rules of thumb.**
 
 - Keep the fastest-growing term, drop the rest, drop the constant: $7n^3+100n^2\log n+10^6=\Theta(n^3)$.
 - Logarithm bases do not matter: $\log_2n=\log_{10}n/\log_{10}2$ differs only by a constant, so just write $\log n$.
 - Growth order: $1\ll\log n\ll\sqrt n\ll n\ll n\log n\ll n^2\ll n^3\ll2^n\ll n!$
+
+![[figures/dm09-growth-rates.svg]]
 
 > [!warning] Big-O is an upper bound
 > $n=O(n^2)$ is a true statement, just a weak one. People often write $O$ when they mean $\Theta$. When precision matters, say which.
@@ -109,6 +113,8 @@ $$
 - Levels until size 1: $\log_2n$.
 
 Total: $n$ per level times $\log_2n$ levels, so $T(n)=\Theta(n\log n)$. This is why merge sort beats the $\Theta(n^2)$ of simple sorts.
+
+![[figures/dm09-merge-sort-tree.svg]]
 
 **Tower of Hanoi.** $T(n)=2T(n-1)+1$ gave $2^n-1$ in [[DM 06 Induction and Recursion]]: exponential.
 

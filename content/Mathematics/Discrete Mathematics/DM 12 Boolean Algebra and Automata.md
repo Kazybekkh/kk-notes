@@ -105,6 +105,8 @@ Run on `1011`: $E\xrightarrow1O\xrightarrow0O\xrightarrow1E\xrightarrow1O$. Ends
 
 The DFA is a directed graph ([[DM 10 Graphs]]) with labelled edges, and running it is following a path.
 
+![[figures/dm12-dfa-even-ones.svg]]
+
 **Example: binary numbers divisible by 3.** Track the value mod 3. Reading bit $b$ turns value $v$ into $2v+b$, so the state $r$ moves to $(2r+b)\bmod3$:
 
 | State $r$ | on `0` | on `1` |
@@ -114,6 +116,8 @@ The DFA is a directed graph ([[DM 10 Graphs]]) with labelled edges, and running 
 | 2 | 1 | 2 |
 
 `110` (six): $0\to1\to0\to0$. Accepted. Three states can test divisibility of numbers of any length.
+
+![[figures/dm12-dfa-mod3.svg]]
 
 ### Regular expressions
 

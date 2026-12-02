@@ -45,6 +45,8 @@ Range equals codomain.
 
 **Bijective:** both. A perfect pairing between $A$ and $B$.
 
+![[figures/dm05-injective-surjective.svg]]
+
 | $f$ | Injective? | Surjective? |
 |---|---|---|
 | $\mathbb Z\to\mathbb Z$, $n\mapsto n^2$ | no ($f(2)=f(-2)$) | no ($-1$ is never hit) |
@@ -76,6 +78,8 @@ Given $f:A\to B$ and $g:B\to C$, the **composition** $g\circ f:A\to C$ is
 $$
 (g\circ f)(a)=g(f(a)).
 $$
+
+![[figures/dm05-composition.svg]]
 
 $f$ acts first. Composition is associative but not commutative: with $f(x)=x+1$ and $g(x)=x^2$, $(g\circ f)(x)=(x+1)^2$ while $(f\circ g)(x)=x^2+1$. The same rule governed matrix products in [[LA 03 Matrices as Linear Maps]].
 
@@ -125,6 +129,8 @@ $$
 
 They are disjoint and cover every integer.
 
+![[figures/dm05-mod3-classes.svg]]
+
 **Checking the three properties** for "$a\sim b$ when $a-b$ is even": reflexive, since $a-a=0$ is even. Symmetric, since if $a-b$ is even so is $b-a$. Transitive, since $a-c=(a-b)+(b-c)$ is a sum of two even numbers. The classes are the evens and the odds.
 
 Equivalence is how mathematics builds new objects: a rational number *is* an equivalence class of fractions ($\tfrac12=\tfrac24=\tfrac36$).
@@ -136,6 +142,8 @@ A relation that is **reflexive, antisymmetric and transitive** is a **partial or
 **Examples.** $\le$ on numbers. $\subseteq$ on sets. "Divides" on positive integers. "Must be completed before" on tasks.
 
 "Partial" because some pairs may be **incomparable**: neither $\{1\}\subseteq\{2\}$ nor $\{2\}\subseteq\{1\}$; neither $2\mid3$ nor $3\mid2$. If every pair is comparable it is a **total order**, like $\le$ on numbers.
+
+![[figures/dm05-hasse-divisors-12.svg]]
 
 A partial order on tasks ("put on socks before shoes") can always be extended to a total order that respects it. Finding one is **topological sorting**, used by build systems, package managers and course prerequisite planning ([[DM 11 Trees and Graph Algorithms]]).
 

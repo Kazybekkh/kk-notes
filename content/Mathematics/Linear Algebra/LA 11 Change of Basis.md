@@ -70,6 +70,8 @@ So $[v]_B=(2.5,0.5)$. Check: $2.5(1,1)+0.5(1,-1)=(2.5+0.5,\;2.5-0.5)=(3,2)$ ✓.
 
 The arrow is the same. Its description changed from $(3,2)$ to $(2.5,0.5)$.
 
+![[figures/la11-new-basis-grid.svg]]
+
 ### A way not to mix up the directions
 
 The two formulas are easy to swap by accident. Test with a basis vector: $b_1$ itself must have new coordinates $(1,0)$. And indeed $B(1,0)=$ first column of $B=b_1$ ✓. So $B$ takes **new** coordinates to **standard** ones.
@@ -212,6 +214,8 @@ R_{WC}=\begin{bmatrix}0&-1\\1&0\end{bmatrix},\qquad p_W=R_{WC}\,p_C=\begin{bmatr
 $$
 
 "Straight ahead of the camera" is "north" in the world, because the camera faces north.
+
+![[figures/la11-camera-frame.svg]]
 
 ### Adding translation: homogeneous coordinates
 

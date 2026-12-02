@@ -132,6 +132,8 @@ Induction also works on recursively built structures such as lists, trees and fo
 
 **Example.** A binary tree is either a single leaf or a root with two subtrees. *Claim:* a binary tree in which every internal node has two children has one more leaf than internal nodes. Base: one leaf, zero internal. Step: if the subtrees have $l_1=i_1+1$ and $l_2=i_2+1$, the whole tree has $l_1+l_2$ leaves and $i_1+i_2+1$ internal nodes, and $l_1+l_2=(i_1+i_2+1)+1$.
 
+![[figures/dm06-full-binary-tree.svg]]
+
 ## Loop invariants
 
 A **loop invariant** is a statement that is true before the loop and stays true after each iteration. Proving it is induction on the number of iterations. When the loop ends, the invariant plus the exit condition gives correctness.
