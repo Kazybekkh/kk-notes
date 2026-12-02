@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="207.744503pt" height="151.2pt" viewBox="0 0 207.744503 151.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="280.455079pt" height="204.12pt" viewBox="0 0 207.744503 151.2" xmlns="http://www.w3.org/2000/svg" version="1.1" style="background: transparent">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -40,7 +40,7 @@ C 57.501186 48.668897 52.039791 61.853871 52.039791 75.6
 C 52.039791 89.346129 57.501186 102.531103 67.221167 112.251084 
 C 76.941148 121.971066 90.126122 127.432461 103.872251 127.432461 
 z
-" clip-path="url(#pb8eda0405c)" style="opacity: 0.12"/>
+" clip-path="url(#pb8eda0405c)" style="opacity: 0.28"/>
    </g>
    <g id="patch_3">
     <path d="M 87.380105 103.872251 
@@ -53,7 +53,7 @@ C 66.302348 68.070631 63.819895 74.063801 63.819895 80.312042
 C 63.819895 86.560282 66.302348 92.553452 70.720521 96.971626 
 C 75.138694 101.389799 81.131864 103.872251 87.380105 103.872251 
 z
-" clip-path="url(#pb8eda0405c)" style="opacity: 0.12"/>
+" clip-path="url(#pb8eda0405c)" style="opacity: 0.28"/>
    </g>
    <g id="patch_4">
     <path d="M 14.343455 136.856545 

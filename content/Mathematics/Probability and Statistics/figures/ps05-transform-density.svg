@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="224.217539pt" height="188.722461pt" viewBox="0 0 224.217539 188.722461" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="302.693678pt" height="254.775322pt" viewBox="0 0 224.217539 188.722461" xmlns="http://www.w3.org/2000/svg" version="1.1" style="background: transparent">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1635,7 +1635,7 @@ L 23.159114 165.916
 L 22.963119 165.916 
 L 22.767123 165.916 
 z
-" clip-path="url(#peb0874e515)" style="fill-opacity: 0.12"/>
+" clip-path="url(#peb0874e515)" style="fill-opacity: 0.28"/>
    </g>
    <g id="patch_2">
     <path d="M 18.283539 165.916 

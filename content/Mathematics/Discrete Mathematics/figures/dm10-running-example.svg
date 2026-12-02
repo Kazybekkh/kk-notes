@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="252pt" height="127.102041pt" viewBox="0 0 252 127.102041" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="340.2pt" height="171.587755pt" viewBox="0 0 252 127.102041" xmlns="http://www.w3.org/2000/svg" version="1.1" style="background: transparent">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -69,27 +69,27 @@ z
 " style="stroke: #000000; stroke-width: 0.9"/>
     </defs>
     <g>
-     <use xlink:href="#m8aeef2c37d" x="16.714286" y="16.714286" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m8aeef2c37d" x="16.714286" y="16.714286" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_2">
     <g>
-     <use xlink:href="#m8aeef2c37d" x="16.714286" y="110.387755" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m8aeef2c37d" x="16.714286" y="110.387755" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_3">
     <g>
-     <use xlink:href="#m8aeef2c37d" x="89.571429" y="63.55102" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m8aeef2c37d" x="89.571429" y="63.55102" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_4">
     <g>
-     <use xlink:href="#m8aeef2c37d" x="162.428571" y="63.55102" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m8aeef2c37d" x="162.428571" y="63.55102" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_5">
     <g>
-     <use xlink:href="#m8aeef2c37d" x="235.285714" y="63.55102" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m8aeef2c37d" x="235.285714" y="63.55102" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="text_1">

@@ -2,10 +2,30 @@
 
 // put your custom CSS here!
 
-// inkfig figures are black line art: invert them in dark mode
-:root[saved-theme="dark"] article img[src$=".svg"] {
-  filter: invert(1);
+// inkfig figures are black line art on a transparent background.
+// Quartz v5 emits ![[x.svg]] as <object>, and Chromium paints that
+// element with an opaque white backdrop. filter: invert(1) then turns
+// the backdrop black, so the figure sits in a solid black rectangle.
+// Prefer <img> (scripts/rewrite-svg-embeds.py, run after the Quartz
+// build). Keep the object rule as a fallback. Size is set on the SVG
+// (about 35% larger than inkfig's default); max-width keeps it in the
+// content column.
+article object[type="image/svg+xml"],
+article img[src$=".svg"],
+article img[src*=".svg?"],
+article img.inkfig {
+  background-color: transparent;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem 0;
 }
-:root[saved-theme="dark"] article object[data$=".svg"] {
+
+:root[saved-theme="dark"] article img[src$=".svg"],
+:root[saved-theme="dark"] article img[src*=".svg?"],
+:root[saved-theme="dark"] article img.inkfig,
+:root[saved-theme="dark"] article object[data$=".svg"],
+:root[saved-theme="dark"] article object[type="image/svg+xml"] {
   filter: invert(1);
-} // Quartz v5 embeds ![[x.svg]] as <object>
+  background-color: transparent;
+}

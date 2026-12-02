@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="228.68pt" height="236.88832pt" viewBox="0 0 228.68 236.88832" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="308.718pt" height="319.799232pt" viewBox="0 0 228.68 236.88832" xmlns="http://www.w3.org/2000/svg" version="1.1" style="background: transparent">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -489,7 +489,7 @@ z
 " style="stroke: #000000"/>
     </defs>
     <g>
-     <use xlink:href="#mdf0f45221d" x="120.62" y="111.745859" style="fill: #ffffff; stroke: #000000"/>
+     <use xlink:href="#mdf0f45221d" x="120.62" y="111.745859" style="fill: none; stroke: #000000"/>
     </g>
    </g>
    <g id="text_9">

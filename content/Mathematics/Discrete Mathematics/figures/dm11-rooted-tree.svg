@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="249.407535pt" height="165.6pt" viewBox="0 0 249.407535 165.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="336.700172pt" height="223.56pt" viewBox="0 0 249.407535 165.6" xmlns="http://www.w3.org/2000/svg" version="1.1" style="background: transparent">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -645,42 +645,42 @@ z
 " style="stroke: #000000; stroke-width: 0.9"/>
     </defs>
     <g>
-     <use xlink:href="#m90a0b98ef1" x="158.355556" y="16.133333" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="158.355556" y="16.133333" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_2">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="105.022222" y="60.577778" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="105.022222" y="60.577778" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_3">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="158.355556" y="60.577778" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="158.355556" y="60.577778" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_4">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="211.688889" y="60.577778" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="211.688889" y="60.577778" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_5">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="82.8" y="105.022222" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="82.8" y="105.022222" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_6">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="127.244444" y="105.022222" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="127.244444" y="105.022222" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_7">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="211.688889" y="105.022222" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="211.688889" y="105.022222" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_8">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="211.688889" y="149.466667" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="211.688889" y="149.466667" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
   </g>

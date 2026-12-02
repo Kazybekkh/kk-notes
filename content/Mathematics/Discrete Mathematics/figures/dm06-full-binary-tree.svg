@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="203.559786pt" height="158.4pt" viewBox="0 0 203.559786 158.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="274.805711pt" height="213.84pt" viewBox="0 0 203.559786 158.4" xmlns="http://www.w3.org/2000/svg" version="1.1" style="background: transparent">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -512,12 +512,12 @@ z
 " style="stroke: #000000; stroke-width: 0.9"/>
     </defs>
     <g>
-     <use xlink:href="#m90a0b98ef1" x="106.103915" y="11.940214" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="106.103915" y="11.940214" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_2">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="61.264057" y="56.780071" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="61.264057" y="56.780071" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_3">
@@ -540,7 +540,7 @@ z
    </g>
    <g id="line2d_4">
     <g>
-     <use xlink:href="#m90a0b98ef1" x="34.360142" y="101.619929" style="fill: #ffffff; stroke: #000000; stroke-width: 0.9"/>
+     <use xlink:href="#m90a0b98ef1" x="34.360142" y="101.619929" style="fill: none; stroke: #000000; stroke-width: 0.9"/>
     </g>
    </g>
    <g id="line2d_5">
