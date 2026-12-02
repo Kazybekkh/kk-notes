@@ -56,7 +56,7 @@ it is False
 
 ## Equivalences in Predicate Logic
 
-Two statements S and T involving predicates and quanrtifiers are logically equivalent, denoted S \equiv T, if and only if they have the same truth value
+Two statements S and T involving predicates and quanrtifiers are logically equivalent, denoted $S \equiv T$, if and only if they have the same truth value
 - for every predicate substitute statements
 - for every domain of discourse used for the variables in the expressions
 
