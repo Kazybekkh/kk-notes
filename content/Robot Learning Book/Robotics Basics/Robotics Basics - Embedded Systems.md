@@ -68,7 +68,7 @@ $$
 ```mermaid
 flowchart TD
     A[Check power and ground] --> B[Minimal test sketch for one component]
-    B --> C{Signal makes sense?}
+    B --> C{"Signal makes sense?"}
     C -- No --> D[Check wiring, pin, voltage, settings]
     D --> B
     C -- Yes --> E[Add next component]

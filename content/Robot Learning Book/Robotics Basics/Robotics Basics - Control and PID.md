@@ -38,7 +38,7 @@ $$
 
 ```mermaid
 flowchart LR
-    R[Target r] --> E((Error e = r - y))
+    R[Target r] --> E(("Error e = r - y"))
     E --> C[Controller, e.g. PID]
     C --> P[Robot or actuator]
     P --> Y[Output y]
