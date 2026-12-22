@@ -100,6 +100,10 @@ Rough effects of raising each gain (these are rules of thumb, not guarantees):
 | $K_i$ | Decreases | Increases | Increases | Removes it |
 | $K_d$ | Small change | Decreases | Decreases | No direct effect |
 
+![[figures/pid_step_response.gif]]
+
+*Step response of the same system with P only, PD and PID.*
+
 ## 5. A simple tuning method
 
 1. Set $K_i = 0$ and $K_d = 0$.

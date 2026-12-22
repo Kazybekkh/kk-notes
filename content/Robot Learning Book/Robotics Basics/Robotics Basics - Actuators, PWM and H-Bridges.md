@@ -32,6 +32,10 @@ $$
 - The motor smooths the fast switching because of its inductance and inertia, so it responds to the average.
 - For vibration-driven robots, **both** frequency and duty cycle change how the robot moves. Here the PWM frequency itself can be the driving frequency, or a slow on/off pattern can be applied on top of a fast PWM.
 
+![[figures/pwm_duty_cycle.gif]]
+
+*25% and 75% duty cycle, with the average voltage each one gives.*
+
 ## 3. Why a motor driver?
 
 A microcontroller pin can only supply a small current, usually a few tens of mA. Motors and coils need much more. So the pin controls a **driver**, and the driver switches the motor power.
@@ -58,6 +62,10 @@ An **H-bridge** is four switches around the motor, laid out like the letter H.
 - Never close both switches on the same side at once. That shorts the supply (**shoot-through**).
 
 The **L298N** is a common dual H-bridge module. It uses bipolar transistors, so it drops roughly 2 V, and the motor gets less than the supply voltage. Modern MOSFET drivers waste much less.
+
+![[figures/h_bridge_direction.gif]]
+
+*Forward, reverse, and shoot-through, which shorts the supply.*
 
 ## 5. Separate supply and common ground
 

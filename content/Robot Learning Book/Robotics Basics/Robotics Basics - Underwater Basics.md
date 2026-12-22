@@ -36,6 +36,10 @@ That is the weight of about 100 g. So if the body weighs less than 100 g it floa
 
 So heavy parts go low, and light or hollow parts go high.
 
+![[figures/underwater_stability.gif]]
+
+*Tilted robots: heavy parts low come back upright, heavy parts high tip over.*
+
 ## 3. Drag
 
 Drag opposes motion through a fluid. At moderate to high speeds:

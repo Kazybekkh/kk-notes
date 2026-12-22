@@ -101,6 +101,10 @@ $$
 
 **Tiny example.** $k = 100$, $m = 1$, $c = 4$. $\zeta = 4 / (2 \times 10) = 0.2$. Underdamped, so it rings.
 
+![[figures/mass_spring_damper_damping.gif]]
+
+*Underdamped rings, critically damped returns fastest without ringing, overdamped is slow.*
+
 ### Resonance
 
 If you drive the system near its natural frequency, a small input gives a large response.
